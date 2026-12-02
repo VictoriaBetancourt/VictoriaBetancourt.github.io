@@ -10,6 +10,36 @@
    Project Details Data (Bilingual ES / EN)
    -------------------------------------------------------------------------- */
 const PROJECT_DETAILS = {
+  conluc: {
+    es: {
+      title: 'ConLuc — Plataforma de Fútbol de Fantasía',
+      subtitle: 'EXPERIENCIA PROFESIONAL · FRONTEND DEVELOPER',
+      description:
+        'Colaboración como desarrolladora Frontend en el equipo de producto de ConLuc, enfocado en una plataforma digital de fútbol de fantasía y entretenimiento deportivo interactivo (incluyendo dinámicas de Fantasy, predicciones y retos competitivos).',
+      highlights: [
+        'Desarrollo de interfaces responsivas y componentes reutilizables orientados a producto real en equipo.',
+        'Implementación de vistas interactivas para gestión de plantillas, estadísticas, jornadas y experiencia de usuario.',
+        'Trabajo colaborativo con estándares de ingeniería frontend, iteración continua y foco en rendimiento visual.'
+      ],
+      tags: ['Frontend Development', 'Fantasy Football', 'UI Components', 'Team Collaboration', 'Responsive Web'],
+      github: null,
+      demo: 'https://conluc.com'
+    },
+    en: {
+      title: 'ConLuc — Fantasy Football Platform',
+      subtitle: 'PROFESSIONAL EXPERIENCE · FRONTEND DEVELOPER',
+      description:
+        'Worked as a Frontend Developer on the ConLuc product team building a digital fantasy football and sports entertainment platform featuring interactive fantasy squad management, predictions, and competitive modes.',
+      highlights: [
+        'Built responsive interfaces and reusable UI components inside a production engineering team.',
+        'Implemented interactive user flows for lineup management, matchday stats, and competitive game views.',
+        'Collaborated across design and engineering iterations with focus on visual clarity and UI responsiveness.'
+      ],
+      tags: ['Frontend Development', 'Fantasy Football', 'UI Components', 'Team Collaboration', 'Responsive Web'],
+      github: null,
+      demo: 'https://conluc.com'
+    }
+  },
   ollie: {
     es: {
       title: 'Ollie',
@@ -258,6 +288,7 @@ const PROJECT_DETAILS = {
 const TRANSLATIONS = {
   es: {
     'nav.about': 'Inicio',
+    'nav.professional': 'Experiencia',
     'nav.featured': 'Destacados',
     'nav.webapps': 'Web Apps',
     'nav.uicraft': 'UI & Craft',
@@ -266,9 +297,15 @@ const TRANSLATIONS = {
     'hero.role1': 'desarrolladora',
     'hero.role2': 'frontend & UI.',
     'hero.lead':
-      'Diseño y construyo interfaces web modernas, responsivas y rápidas. Me enfoco en cuidar cada detalle visual, la arquitectura de componentes y las micro-interacciones que hacen memorable un producto digital.',
-    'hero.cta': 'Explora mis proyectos y laboratorios interactivos:',
+      'Diseño y construyo interfaces web modernas, responsivas y rápidas. Con experiencia en equipo desarrollando plataformas de fútbol de fantasía (ConLuc) y aplicaciones web propias cuidando cada detalle visual y de interacción.',
+    'hero.cta': 'Explora mi experiencia, proyectos y laboratorios interactivos:',
     'hero.scroll': 'Scroll',
+    'sec0.title': 'Experiencia Profesional',
+    'sec0.desc':
+      'Trabajo en equipo real construyendo producto digital en producción, iterando interfaces interactivas, componentes escalables y experiencia de usuario.',
+    'card.conluc.desc':
+      'Desarrollo frontend dentro del equipo de ingeniería de ConLuc para su plataforma digital de fútbol de fantasía. Creación de vistas interactivas, componentes UI reutilizables y experiencias responsivas para gestión de plantillas, jornadas y modos competitivos.',
+    'btn.company': 'ConLuc ↗',
     'sec1.title': 'Proyectos Destacados',
     'sec1.desc':
       'Aplicaciones frontend principales donde combino diseño visual cuidado, tipado sólido y experiencia de usuario fluida en web y móvil.',
@@ -319,6 +356,7 @@ const TRANSLATIONS = {
   },
   en: {
     'nav.about': 'About',
+    'nav.professional': 'Experience',
     'nav.featured': 'Featured',
     'nav.webapps': 'Web Apps',
     'nav.uicraft': 'UI Craft',
@@ -327,9 +365,15 @@ const TRANSLATIONS = {
     'hero.role1': 'frontend developer',
     'hero.role2': '& UI craftsman.',
     'hero.lead':
-      'I design and build modern, responsive, and fast web interfaces. I care deeply about visual polish, component architecture, and the micro-interactions that make digital products feel effortless.',
-    'hero.cta': 'Explore my work and interactive frontend labs:',
+      'I design and build modern, responsive, and fast web interfaces. Experienced working on a production fantasy football team (ConLuc) as well as crafting independent web apps with strong focus on visual polish and micro-interactions.',
+    'hero.cta': 'Explore my experience, projects, and interactive frontend labs:',
     'hero.scroll': 'Scroll',
+    'sec0.title': 'Professional Experience',
+    'sec0.desc':
+      'Hands-on production team experience building interactive digital products, scalable UI components, and responsive user journeys.',
+    'card.conluc.desc':
+      'Frontend development within the ConLuc engineering team building a fantasy football digital platform. Crafted interactive views, reusable UI components, and responsive workflows for squad management, matchdays, and competitive modes.',
+    'btn.company': 'ConLuc ↗',
     'sec1.title': 'Featured Projects',
     'sec1.desc':
       'Flagship frontend applications combining refined visual direction, typed component architecture, and smooth user experiences across desktop and mobile.',
