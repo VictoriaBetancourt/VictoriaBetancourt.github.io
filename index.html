@@ -483,6 +483,121 @@
       </div>
 
       <div class="cards-grid">
+        <!-- Sistema GRP Multi-Estado — Wide Dashboard Card -->
+        <article class="reveal project-card featured-highlight card-wide">
+          <div class="card-media-wide">
+            <!-- Left Pane: GRP Multi-Estado Interactive Dashboard Preview -->
+            <div class="card-media-pane">
+              <div class="mockup-stage bg-grp">
+                <div class="browser-window">
+                  <div class="browser-chrome">
+                    <div class="chrome-dots"><span></span><span></span><span></span></div>
+                    <span class="chrome-url">grp-multiestado / panel-de-control</span>
+                    <span class="chrome-url" style="color: #93c5fd;">MULTI-ESTADO</span>
+                  </div>
+                  <div class="browser-body">
+                    <div class="grp-layout">
+                      <div class="grp-sidebar">
+                        <div style="font-family: var(--font-display); font-size: 10px; color: #dbeafe; font-weight: 600;">GRP</div>
+                        <span class="grp-badge">ADMIN</span>
+                        <span class="grp-badge" style="background: rgba(34,197,94,0.16); border-color: rgba(34,197,94,0.4); color: #86efac;">ENTIDAD</span>
+                        <div class="ollie-nav-item active" style="background: rgba(59,130,246,0.65); margin-top: 4px;"></div>
+                        <div class="ollie-nav-item" style="width: 75%;"></div>
+                        <div class="ollie-nav-item" style="width: 65%;"></div>
+                      </div>
+
+                      <div style="display: flex; flex-direction: column; gap: 7px;">
+                        <div class="grp-kpis">
+                          <div class="grp-kpi">
+                            <div class="grp-kpi-label">BALANCE</div>
+                            <div class="grp-kpi-val" style="color: #86efac;">+$2.4M</div>
+                          </div>
+                          <div class="grp-kpi">
+                            <div class="grp-kpi-label">PATRIMONIO</div>
+                            <div class="grp-kpi-val">148</div>
+                          </div>
+                          <div class="grp-kpi">
+                            <div class="grp-kpi-label">MUNICIPIOS</div>
+                            <div class="grp-kpi-val" style="color: #93c5fd;">Activos</div>
+                          </div>
+                        </div>
+
+                        <div class="grp-charts">
+                          <div class="grp-chart-box">
+                            <span style="font-family: var(--font-mono); font-size: 7px; color: rgba(255,255,255,0.5);">INGRESOS VS EGRESOS</span>
+                            <div class="grp-donut-wrap">
+                              <div class="grp-donut" aria-hidden="true"></div>
+                            </div>
+                          </div>
+                          <div class="grp-chart-box">
+                            <span style="font-family: var(--font-mono); font-size: 7px; color: rgba(255,255,255,0.5);">BIENES CULTURALES</span>
+                            <div class="grp-bars">
+                              <span style="height: 55%;"></span>
+                              <span style="height: 88%;"></span>
+                              <span style="height: 66%;"></span>
+                              <span style="height: 44%;"></span>
+                              <span style="height: 78%;"></span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Pane: Multi-Tenant & Data Visualization Highlights -->
+            <div class="card-media-pane">
+              <div class="mockup-stage bg-grp">
+                <div style="width: 100%; height: 100%; border: 1px solid rgba(59, 130, 246, 0.28); border-radius: 6px; background: rgba(10, 14, 22, 0.88); padding: 14px; display: flex; flex-direction: column; justify-content: space-between;">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-family: var(--font-mono); font-size: 9px; color: #93c5fd; letter-spacing: 0.12em;">MULTI-TENANT ARCHITECTURE</span>
+                    <span style="font-family: var(--font-mono); font-size: 8.5px; color: #86efac;">SUPABASE AUTH</span>
+                  </div>
+                  <div>
+                    <div style="font-family: var(--font-display); font-size: 16px; color: #ffffff; font-weight: 400; margin-bottom: 5px;">Panel Ejecutivo Multi-Estado</div>
+                    <div style="font-family: var(--font-mono); font-size: 9.5px; color: rgba(255,255,255,0.5); line-height: 1.55;">
+                      Control de acceso por rol y entidad, métricas financieras por municipio y analítica visual en tiempo real.
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                    <span class="tech-tag" style="border-color: rgba(59,130,246,0.38); color: #bfdbfe;">Streamlit</span>
+                    <span class="tech-tag" style="border-color: rgba(59,130,246,0.38); color: #bfdbfe;">Supabase</span>
+                    <span class="tech-tag" style="border-color: rgba(59,130,246,0.38); color: #bfdbfe;">Plotly</span>
+                    <span class="tech-tag" style="border-color: rgba(59,130,246,0.38); color: #bfdbfe;">Pandas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title-badge">Sistema GRP Multi-Estado</h3>
+              <div class="card-actions">
+                <span class="card-year">2026</span>
+                <button type="button" class="btn-card-secondary" data-project-modal="grp" data-i18n="btn.details">Detalles</button>
+                <a href="https://github.com/AvilaCervantesAlan-202121530/grp-multiestado" target="_blank" rel="noopener noreferrer" class="btn-card-primary">GitHub ↗</a>
+              </div>
+            </div>
+
+            <p class="card-desc" data-i18n="card.grp.desc">
+              Sistema web de Gestión de Recursos Públicos (GRP) multi-estado con autenticación y control por rol en Supabase. Incluye panel ejecutivo con métricas de balance financiero por municipios, gestión de patrimonio cultural y gráficas interactivas en Plotly.
+            </p>
+
+            <div class="card-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">Supabase Auth</span>
+              <span class="tech-tag">Plotly</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Dashboard UI</span>
+            </div>
+          </div>
+          <div class="card-accent-bar"></div>
+        </article>
+
         <!-- Imperio del Tamal -->
         <article class="reveal project-card">
           <div class="card-media">

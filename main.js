@@ -100,6 +100,36 @@ const PROJECT_DETAILS = {
       demo: 'https://nailify-psi.vercel.app'
     }
   },
+  grp: {
+    es: {
+      title: 'Sistema GRP Multi-Estado',
+      subtitle: 'PLATAFORMA GUBERNAMENTAL · DASHBOARD & AUTH MULTI-ENTIDAD',
+      description:
+        'Sistema web de Gestión de Recursos Públicos (GRP) con arquitectura multi-estado. Integra autenticación y control de acceso por rol y entidad federativa mediante Supabase, junto con un panel ejecutivo interactivo para finanzas municipales y patrimonio cultural.',
+      highlights: [
+        'Autenticación con Supabase Auth y perfilado dinámico por Rol y Estado (aislamiento de datos por entidad y municipios).',
+        'Dashboard interactivo con métricas de Balance Financiero (ingresos vs egresos) y registro de Bienes Culturales.',
+        'Visualizaciones dinámicas con Plotly Express (gráfica de dona financiera y barras de patrimonio) y procesamiento con Pandas.'
+      ],
+      tags: ['Python', 'Streamlit', 'Supabase', 'Plotly', 'Pandas', 'Multi-Tenant UI'],
+      github: 'https://github.com/AvilaCervantesAlan-202121530/grp-multiestado',
+      demo: null
+    },
+    en: {
+      title: 'Multi-State GRP System',
+      subtitle: 'GOVERNMENT RESOURCE PLANNING · MULTI-TENANT DASHBOARD',
+      description:
+        'Multi-state Government Resource Planning (GRP) web platform featuring role- and state-scoped authentication via Supabase, paired with an interactive executive dashboard for municipal finances and cultural heritage tracking.',
+      highlights: [
+        'Supabase Auth with role-based access control and automatic entity/municipality data scoping.',
+        'Executive KPI dashboard tracking financial balance (revenue vs expenses) and registered cultural assets.',
+        'Interactive Plotly Express visualizations (donut & bar charts) backed by Pandas data aggregation.'
+      ],
+      tags: ['Python', 'Streamlit', 'Supabase', 'Plotly', 'Pandas', 'Multi-Tenant UI'],
+      github: 'https://github.com/AvilaCervantesAlan-202121530/grp-multiestado',
+      demo: null
+    }
+  },
   tamal: {
     es: {
       title: 'Imperio del Tamal',
@@ -322,6 +352,8 @@ const TRANSLATIONS = {
       'Aplicación web frontend desarrollada en TypeScript con arquitectura modular de componentes, estados claros y diseño adaptable de escritorio a móvil. Enfocada en ofrecer una interfaz limpia, veloz y pulida.',
     'card.nailify.desc':
       'Plataforma web desplegada en Vercel con enfoque visual editorial para el universo de nail art y manicure. Combina estética moderna, tarjetas limpias y navegación fluida para cualquier dispositivo.',
+    'card.grp.desc':
+      'Sistema web de Gestión de Recursos Públicos (GRP) multi-estado con autenticación y control por rol en Supabase. Incluye panel ejecutivo con métricas de balance financiero por municipios, gestión de patrimonio cultural y gráficas interactivas en Plotly.',
     'card.tamal.desc':
       'Sitio web comercial gastronómico con catálogo interactivo y personalidad visual cálida. Desplegado en GitHub Pages con JavaScript y maquetación responsive.',
     'card.tese.desc':
@@ -390,6 +422,8 @@ const TRANSLATIONS = {
       'Frontend web application crafted in TypeScript with a modular component architecture, clear interactive states, and seamless desktop-to-mobile responsiveness.',
     'card.nailify.desc':
       'Production web app deployed on Vercel with an editorial visual aesthetic for nail art and studio care. Blends modern styling, clean cards, and fluid navigation.',
+    'card.grp.desc':
+      'Multi-state Government Resource Planning (GRP) web system powered by Supabase role/state authentication. Features an interactive executive dashboard for municipal financial balances, cultural heritage assets, and live Plotly visualizations.',
     'card.tamal.desc':
       'Interactive culinary storefront featuring warm brand aesthetics and an online menu catalog. Deployed on GitHub Pages with responsive HTML, CSS, and JavaScript.',
     'card.tese.desc':

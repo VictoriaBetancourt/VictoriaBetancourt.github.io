@@ -1164,6 +1164,121 @@ main {
   color: rgba(255, 255, 255, 0.42);
 }
 
+/* GRP Multi-Estado Dashboard Mockup */
+.bg-grp {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(59, 130, 246, 0.25), transparent 54%),
+    radial-gradient(circle at 82% 80%, rgba(16, 185, 129, 0.16), transparent 50%),
+    #080c12;
+}
+
+.grp-layout {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  gap: 8px;
+  height: 100%;
+}
+
+.grp-sidebar {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 5px;
+  padding: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.grp-badge {
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  padding: 2px 5px;
+  border-radius: 2px;
+  background: rgba(59, 130, 246, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  color: #bfdbfe;
+  text-align: center;
+}
+
+.grp-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.grp-kpi {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 4px;
+  padding: 6px 7px;
+}
+
+.grp-kpi-label {
+  font-family: var(--font-mono);
+  font-size: 7px;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.grp-kpi-val {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.grp-charts {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 7px;
+  flex: 1;
+}
+
+.grp-chart-box {
+  background: rgba(0, 0, 0, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 4px;
+  padding: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.grp-donut-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.grp-donut {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: conic-gradient(#22c55e 0deg 235deg, #ef4444 235deg 360deg);
+  position: relative;
+}
+
+.grp-donut::after {
+  content: '';
+  position: absolute;
+  inset: 11px;
+  border-radius: 50%;
+  background: #0b1018;
+}
+
+.grp-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 42px;
+}
+
+.grp-bars span {
+  flex: 1;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(to top, rgba(59, 130, 246, 0.35), rgba(147, 197, 253, 0.92));
+}
+
 /* Tamal UI Mockup */
 .bg-tamal {
   background:
