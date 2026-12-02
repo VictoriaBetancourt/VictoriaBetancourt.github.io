@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio Frontend de Victoria Montes (@VictoriaBetancourt) — Desarrollo web, interfaces modernas, Ollie, Nailify y proyectos interactivos.">
+  <title>Victoria Montes — Frontend Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Fixed Ambient Hero WebGL Shader -->
+  <canvas id="shader-bg" aria-hidden="true"></canvas>
+
+  <!-- Fixed Minimal Navigation -->
+  <nav id="nav" aria-label="Navegación principal">
+    <div class="container nav-inner">
+      <a href="#about" class="brand-pill">&lt;victoria /&gt;</a>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li>
+            <a href="#about" class="nav-pill active" style="--c: 255 255 255;" data-i18n="nav.about">Inicio</a>
+          </li>
+          <li>
+            <a href="#featured" class="nav-pill" style="--c: 168 85 247;" data-i18n="nav.featured">Destacados</a>
+          </li>
+          <li>
+            <a href="#webapps" class="nav-pill" style="--c: 59 130 246;" data-i18n="nav.webapps">Web Apps</a>
+          </li>
+          <li>
+            <a href="#ui-craft" class="nav-pill" style="--c: 34 197 94;" data-i18n="nav.uicraft">UI &amp; Craft</a>
+          </li>
+          <li>
+            <a href="#demos" class="nav-pill" style="--c: 236 72 153;" data-i18n="nav.demos">Demos</a>
+          </li>
+        </ul>
+
+        <button id="lang-toggle" class="lang-toggle" type="button" title="Switch to English">EN</button>
+
+        <button id="menu-btn" class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="mobile-menu">
+      <ul>
+        <li><a href="#about" class="mobile-nav-link" style="--c: 255 255 255;" data-i18n="nav.about">Inicio</a></li>
+        <li><a href="#featured" class="mobile-nav-link" style="--c: 168 85 247;" data-i18n="nav.featured">Destacados</a></li>
+        <li><a href="#webapps" class="mobile-nav-link" style="--c: 59 130 246;" data-i18n="nav.webapps">Web Apps</a></li>
+        <li><a href="#ui-craft" class="mobile-nav-link" style="--c: 34 197 94;" data-i18n="nav.uicraft">UI &amp; Craft</a></li>
+        <li><a href="#demos" class="mobile-nav-link" style="--c: 236 72 153;" data-i18n="nav.demos">Demos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ====================================================================
+         HERO / ABOUT
+         ==================================================================== -->
+    <section id="about" data-accent="255 255 255" class="hero-section container">
+      <div class="hero-grid-bg" aria-hidden="true">
+        <div class="hero-grid-lines"></div>
+        <div class="hero-grid-vignette"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="reveal hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.eyebrow">DISPONIBLE PARA PROYECTOS FRONTEND</span>
+        </p>
+
+        <h1 class="reveal reveal-delay-1 hero-title">
+          Victoria Montes,<br>
+          <span class="tier-2" data-i18n="hero.role1">desarrolladora</span><br>
+          <span class="tier-3" data-i18n="hero.role2">frontend &amp; UI.</span>
+        </h1>
+
+        <p class="reveal reveal-delay-2 hero-lead" data-i18n="hero.lead">
+          Diseño y construyo interfaces web modernas, responsivas y rápidas. Me enfoco en cuidar cada detalle visual, la arquitectura de componentes y las micro-interacciones que hacen memorable un producto digital.
+        </p>
+
+        <p class="reveal reveal-delay-2 hero-stack">
+          HTML5 · CSS3 · JavaScript · TypeScript · React · Tailwind CSS · UI/UX · Responsive Design · Git · Vercel
+        </p>
+
+        <p class="reveal reveal-delay-2 hero-cta-note" data-i18n="hero.cta">
+          Explora mis proyectos y laboratorios interactivos:
+        </p>
+
+        <div class="reveal reveal-delay-3 hero-pills">
+          <a href="#featured" class="hero-pill" style="--c: 168 85 247;" data-i18n="nav.featured">Destacados</a>
+          <a href="#webapps" class="hero-pill" style="--c: 59 130 246;" data-i18n="nav.webapps">Web Apps</a>
+          <a href="#ui-craft" class="hero-pill" style="--c: 34 197 94;" data-i18n="nav.uicraft">UI &amp; Craft</a>
+          <a href="#demos" class="hero-pill" style="--c: 236 72 153;" data-i18n="nav.demos">Demos</a>
+        </div>
+
+        <div class="reveal reveal-delay-3 hero-links">
+          <a href="https://github.com/VictoriaBetancourt" target="_blank" rel="noopener noreferrer" class="hero-link">
+            github.com/VictoriaBetancourt ↗
+          </a>
+          <span class="hero-link-sep">·</span>
+          <a href="https://nailify-psi.vercel.app" target="_blank" rel="noopener noreferrer" class="hero-link">
+            nailify-psi.vercel.app ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-line"></div>
+        <span class="scroll-label" data-i18n="hero.scroll">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         01 · FEATURED FRONTEND PROJECTS (OLLIE & NAILIFY)
+         ==================================================================== -->
+    <section id="featured" data-accent="168 85 247" class="portfolio-section container">
+      <div class="reveal section-header">
+        <div class="section-index-row">
+          <span class="section-number">01</span>
+          <div class="section-rule"></div>
+        </div>
+        <h2 class="section-title" data-i18n="sec1.title">Proyectos Destacados</h2>
+        <p class="section-desc" data-i18n="sec1.desc">
+          Aplicaciones frontend principales donde combino diseño visual cuidado, tipado sólido y experiencia de usuario fluida en web y móvil.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- OLLIE — Wide Featured Card -->
+        <article class="reveal project-card featured-highlight card-wide">
+          <div class="card-media-wide">
+            <!-- Desktop UI Preview -->
+            <div class="card-media-pane">
+              <div class="mockup-stage bg-ollie">
+                <div class="browser-window">
+                  <div class="browser-chrome">
+                    <div class="chrome-dots"><span></span><span></span><span></span></div>
+                    <span class="chrome-url">ollie.app / workspace</span>
+                    <span class="chrome-url" style="color: #c4b5fd;">TS</span>
+                  </div>
+                  <div class="browser-body">
+                    <div class="ollie-layout">
+                      <div class="ollie-sidebar">
+                        <div class="ollie-logo-dot">ollie.</div>
+                        <div class="ollie-nav-item active"></div>
+                        <div class="ollie-nav-item" style="width: 72%;"></div>
+                        <div class="ollie-nav-item" style="width: 60%;"></div>
+                        <div class="ollie-nav-item" style="width: 78%;"></div>
+                      </div>
+                      <div class="ollie-main">
+                        <div class="ollie-header-bar">
+                          <span style="font-family: var(--font-display); font-size: 11px; color: #fff;">Ollie Interface</span>
+                          <span class="ollie-pill">TypeScript · UI</span>
+                        </div>
+                        <div class="ollie-cards-row">
+                          <div class="ollie-stat">
+                            <div class="ollie-stat-label">COMPONENTS</div>
+                            <div class="ollie-stat-val">Modular</div>
+                          </div>
+                          <div class="ollie-stat">
+                            <div class="ollie-stat-label">LAYOUT</div>
+                            <div class="ollie-stat-val">Responsive</div>
+                          </div>
+                          <div class="ollie-stat">
+                            <div class="ollie-stat-label">STATE</div>
+                            <div class="ollie-stat-val">Typed</div>
+                          </div>
+                        </div>
+                        <div class="ollie-canvas-card">
+                          <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 8px; color: rgba(255,255,255,0.5);">
+                            <span>ACTIVITY STREAM</span>
+                            <span style="color: #d8b4fe;">LIVE UI</span>
+                          </div>
+                          <div class="ollie-bars">
+                            <span style="height: 45%;"></span>
+                            <span style="height: 74%;"></span>
+                            <span style="height: 58%;"></span>
+                            <span style="height: 92%;"></span>
+                            <span style="height: 68%;"></span>
+                            <span style="height: 84%;"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mobile Responsive Preview -->
+            <div class="card-media-pane">
+              <div class="mockup-stage bg-ollie">
+                <div class="mobile-device">
+                  <div class="mobile-notch"></div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-family: var(--font-display); font-size: 12px; color: #e9d5ff; font-weight: 600;">ollie.</span>
+                    <span class="mobile-chip">v1.0</span>
+                  </div>
+                  <div class="mobile-chip-row">
+                    <span class="mobile-chip">Overview</span>
+                    <span class="mobile-chip" style="background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.5);">Views</span>
+                  </div>
+                  <div style="flex: 1; border-radius: 8px; border: 1px solid rgba(168,85,247,0.28); background: linear-gradient(160deg, rgba(168,85,247,0.22), rgba(15,15,24,0.6)); padding: 10px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <span style="font-family: var(--font-mono); font-size: 8px; color: #d8b4fe;">MOBILE FIRST</span>
+                    <span style="font-family: var(--font-display); font-size: 11px; color: #fff; line-height: 1.3;">Fluid interactions crafted for every viewport.</span>
+                  </div>
+                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
+                    <div style="height: 28px; border-radius: 6px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.07);"></div>
+                    <div style="height: 28px; border-radius: 6px; background: rgba(168,85,247,0.18); border: 1px solid rgba(168,85,247,0.35);"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title-badge">Ollie — TypeScript Web App</h3>
+              <div class="card-actions">
+                <span class="card-year">2026</span>
+                <button type="button" class="btn-card-secondary" data-project-modal="ollie" data-i18n="btn.details">Detalles</button>
+                <a href="https://github.com/VictoriaBetancourt/ollie" target="_blank" rel="noopener noreferrer" class="btn-card-primary">GitHub ↗</a>
+              </div>
+            </div>
+
+            <p class="card-desc" data-i18n="card.ollie.desc">
+              Aplicación web frontend desarrollada en TypeScript con arquitectura modular de componentes, estados claros y diseño adaptable de escritorio a móvil. Enfocada en ofrecer una interfaz limpia, veloz y pulida.
+            </p>
+
+            <div class="card-tags">
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Frontend Architecture</span>
+              <span class="tech-tag">Component UI</span>
+              <span class="tech-tag">Responsive Design</span>
+              <span class="tech-tag">UI/UX</span>
+            </div>
+          </div>
+          <div class="card-accent-bar"></div>
+        </article>
+
+        <!-- NAILIFY — Wide Featured Card with Live Vercel Demo -->
+        <article class="reveal project-card featured-highlight card-wide">
+          <div class="card-media-wide">
+            <!-- Main Nailify Studio UI -->
+            <div class="card-media-pane">
+              <div class="mockup-stage bg-nailify">
+                <div class="browser-window">
+                  <div class="browser-chrome">
+                    <div class="chrome-dots"><span></span><span></span><span></span></div>
+                    <span class="chrome-url">nailify-psi.vercel.app</span>
+                    <span class="chrome-url" style="color: #86efac;">LIVE</span>
+                  </div>
+                  <div class="browser-body">
+                    <div class="nailify-hero">
+                      <div>
+                        <div class="nailify-title">Nailify Studio</div>
+                        <div class="nailify-sub">NAIL ART · DESIGN · EXPERIENCE</div>
+                      </div>
+                      <div class="nailify-swatches" aria-hidden="true">
+                        <span class="swatch" style="background: linear-gradient(180deg, #f9a8d4, #ec4899);"></span>
+                        <span class="swatch" style="background: linear-gradient(180deg, #e9d5ff, #a855f7);"></span>
+                        <span class="swatch" style="background: linear-gradient(180deg, #fecdd3, #fb7185);"></span>
+                        <span class="swatch" style="background: linear-gradient(180deg, #fff1f2, #fda4af);"></span>
+                      </div>
+                    </div>
+
+                    <div class="nailify-grid">
+                      <div class="nailify-service">
+                        <span class="nailify-service-tag">01 · COLLECTION</span>
+                        <span class="nailify-service-name">Glazed Pearl</span>
+                        <span class="nailify-service-meta">Soft chrome finish</span>
+                      </div>
+                      <div class="nailify-service" style="border-color: rgba(236, 72, 153, 0.35); background: rgba(236, 72, 153, 0.08);">
+                        <span class="nailify-service-tag">02 · TRENDING</span>
+                        <span class="nailify-service-name">Aura Rose</span>
+                        <span class="nailify-service-meta">Custom airbrush</span>
+                      </div>
+                      <div class="nailify-service">
+                        <span class="nailify-service-tag">03 · MINIMAL</span>
+                        <span class="nailify-service-name">Micro French</span>
+                        <span class="nailify-service-meta">Clean gel line</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Nailify Aesthetic / Deployment Spec Pane -->
+            <div class="card-media-pane">
+              <div class="mockup-stage bg-nailify">
+                <div style="width: 100%; height: 100%; border: 1px solid rgba(244, 114, 182, 0.25); border-radius: 6px; background: rgba(14, 10, 15, 0.85); padding: 14px; display: flex; flex-direction: column; justify-content: space-between;">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-family: var(--font-mono); font-size: 9px; color: #f9a8d4; letter-spacing: 0.12em;">VERCEL DEPLOYMENT</span>
+                    <span style="width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 8px #22c55e;"></span>
+                  </div>
+                  <div>
+                    <div style="font-family: var(--font-display); font-size: 16px; color: #ffffff; font-weight: 400; margin-bottom: 4px;">Editorial Beauty UI</div>
+                    <div style="font-family: var(--font-mono); font-size: 9.5px; color: rgba(255,255,255,0.48); line-height: 1.55;">
+                      Curated visual system, responsive grid &amp; interactive experience published live for real users.
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                    <span class="tech-tag" style="border-color: rgba(244,114,182,0.35); color: #fbcfe8;">JavaScript</span>
+                    <span class="tech-tag" style="border-color: rgba(244,114,182,0.35); color: #fbcfe8;">Vercel</span>
+                    <span class="tech-tag" style="border-color: rgba(244,114,182,0.35); color: #fbcfe8;">UI/UX</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title-badge">Nailify — Web App en Producción</h3>
+              <div class="card-actions">
+                <span class="card-year">2026</span>
+                <button type="button" class="btn-card-secondary" data-project-modal="nailify" data-i18n="btn.details">Detalles</button>
+                <a href="https://github.com/VictoriaBetancourt/Nailify" target="_blank" rel="noopener noreferrer" class="btn-card-secondary">GitHub ↗</a>
+                <a href="https://nailify-psi.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-card-primary" data-i18n="btn.demo">Live Demo ↗</a>
+              </div>
+            </div>
+
+            <p class="card-desc" data-i18n="card.nailify.desc">
+              Plataforma web desplegada en Vercel con enfoque visual editorial para el universo de nail art y manicure. Combina estética moderna, tarjetas limpias y navegación fluida para cualquier dispositivo.
+            </p>
+
+            <div class="card-tags">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">UI/UX Design</span>
+              <span class="tech-tag">Vercel</span>
+            </div>
+          </div>
+          <div class="card-accent-bar"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 · WEB APPLICATIONS & PUBLISHED SITES
+         ==================================================================== -->
+    <section id="webapps" data-accent="59 130 246" class="portfolio-section container">
+      <div class="reveal section-header">
+        <div class="section-index-row">
+          <span class="section-number">02</span>
+          <div class="section-rule"></div>
+        </div>
+        <h2 class="section-title" data-i18n="sec2.title">Aplicaciones &amp; Sitios Web</h2>
+        <p class="section-desc" data-i18n="sec2.desc">
+          Proyectos publicados en GitHub y GitHub Pages: tiendas, portales institucionales, herramientas interactivas y sistemas de catálogo.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Imperio del Tamal -->
+        <article class="reveal project-card">
+          <div class="card-media">
+            <div class="mockup-stage bg-tamal">
+              <div class="browser-window">
+                <div class="browser-chrome">
+                  <div class="chrome-dots"><span></span><span></span><span></span></div>
+                  <span class="chrome-url">victoriabetancourt.github.io/imperio-del-tamal</span>
+                </div>
+                <div class="browser-body">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-family: var(--font-display); font-size: 13px; color: #fed7aa; font-weight: 500;">Imperio del Tamal</span>
+                    <span style="font-family: var(--font-mono); font-size: 8.5px; color: #fb923c; border: 1px solid rgba(251,146,60,0.4); padding: 2px 6px; border-radius: 2px;">MENÚ WEB</span>
+                  </div>
+                  <div class="tamal-menu">
+                    <div class="tamal-item">
+                      <span style="font-family: var(--font-mono); font-size: 8px; color: #fdba74;">CLÁSICOS</span>
+                      <span style="font-family: var(--font-display); font-size: 11px; color: #fff;">Verde · Mole · Rajas</span>
+                    </div>
+                    <div class="tamal-item">
+                      <span style="font-family: var(--font-mono); font-size: 8px; color: #fdba74;">ESPECIALES</span>
+                      <span style="font-family: var(--font-display); font-size: 11px; color: #fff;">Oaxaqueños &amp; Dulce</span>
+                    </div>
+                    <div class="tamal-item" style="grid-column: span 2; flex-direction: row; align-items: center;">
+                      <span style="font-family: var(--font-mono); font-size: 8.5px; color: rgba(255,255,255,0.65);">CATÁLOGO INTERACTIVO + PEDIDOS</span>
+                      <span style="font-family: var(--font-mono); font-size: 8.5px; color: #86efac;">● PAGES</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title-badge">Imperio del Tamal</h3>
+              <div class="card-actions">
+                <span class="card-year">2026</span>
+                <button type="button" class="btn-card-secondary" data-project-modal="tamal" data-i18n="btn.details">Detalles</button>
+                <a href="https://github.com/VictoriaBetancourt/imperio-del-tamal" target="_blank" rel="noopener noreferrer" class="btn-card-secondary">GitHub ↗</a>
+                <a href="https://victoriabetancourt.github.io/imperio-del-tamal/" target="_blank" rel="noopener noreferrer" class="btn-card-primary" data-i18n="btn.live">Ver sitio ↗</a>
+              </div>
+            </div>
+
+            <p class="card-desc" data-i18n="card.tamal.desc">
+              Sitio web comercial gastronómico con catálogo interactivo y personalidad visual cálida. Desplegado en GitHub Pages con JavaScript y maquetación responsive.
+            </p>
+
+            <div class="card-tags">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">GitHub Pages</span>
+            </div>
+          </div>
+          <div class="card-accent-bar"></div>
+        </article>
+
+        <!-- Estacionamiento TESE -->
+        <article class="reveal project-card">
+          <div class="card-media">
+            <div class="mockup-stage bg-tese">
+              <div class="browser-window">
+                <div class="browser-chrome">
+                  <div class="chrome-dots"><span></span><span></span><span></span></div>
+                  <span class="chrome-url">victoriabetancourt.github.io/estacionamiento-tese</span>
+                </div>
+                <div class="browser-body">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-family: var(--font-display); font-size: 12.5px; color: #dbeafe;">Estacionamiento TESE</span>
+                    <span style="font-family: var(--font-mono); font-size: 8px; color: #93c5fd;">ZONA A · CONTROL</span>
+                  </div>
+                  <div class="parking-grid">
+                    <div class="parking-slot free">A-01</div>
+                    <div class="parking-slot busy">A-02</div>
+                    <div class="parking-slot free">A-03</div>
+                    <div class="parking-slot free">A-04</div>
+                    <div class="parking-slot busy">A-05</div>
+                    <div class="parking-slot busy">B-01</div>
+                    <div class="parking-slot free">B-02</div>
+                    <div class="parking-slot free">B-03</div>
+                    <div class="parking-slot busy">B-04</div>
+                    <div class="parking-slot free">B-05</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title-badge">Estacionamiento TESE</h3>
+              <div class="card-actions">
+                <span class="card-year">2026</span>
+                <button type="button" class="btn-card-secondary" data-project-modal="tese" data-i18n="btn.details">Detalles</button>
+                <a href="https://github.com/VictoriaBetancourt/estacionamiento-tese" target="_blank" rel="noopener noreferrer" class="btn-card-secondary">GitHub ↗</a>
+                <a href="https://victoriabetancourt.github.io/estacionamiento-tese/" target="_blank" rel="noopener noreferrer" class="btn-card-primary" data-i18n="btn.live">Ver sitio ↗</a>
+              </div>
+            </div>
+
+            <p class="card-desc" data-i18n="card.tese.desc">
+              Interfaz web institucional para gestión y consulta del estacionamiento del TESE. Maquetación semántica enfocada en claridad visual, rapidez y facilidad de uso.
+            </p>
+
+            <div class="card-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">Institutional UI</span>
+              <span class="tech-tag">GitHub Pages</span>
+            </div>
+          </div>
+          <div class="card-accent-bar"></div>
+        </article>
+
+        <!-- Analizador Web App -->
+        <article class="reveal project-card">
+          <div class="card-media">
+            <div class="mockup-stage bg-analyzer">
+              <div class="browser-window">
+                <div class="browser-chrome">
+                  <div class="chrome-dots"><span></span><span></span><span></span></div>
+                  <span class="chrome-url">analizador-app / inspector</span>
+                </div>
+                <div class="browser-body">
+                  <div class="code-lines">
+                    <div><span class="tok-kw">async function</span> <span class="tok-fn">analyzePayload</span>(input) {</div>
+                    <div>&nbsp;&nbsp;<span class="tok-kw">const</span> tokens = <span class="tok-fn">tokenize</span>(input);</div>
+                    <div>&nbsp;&nbsp;<span class="tok-kw">return</span> { status: <span class="tok-str">'ok'</span>, count: <span class="tok-num">tokens.length</span> };</div>
+                    <div>}</div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 8.5px; color: rgba(255,255,255,0.45);">
+                    <span>SERVERLESS READY</span>
+                    <span style="color: #7dd3fc;">200 OK · 14ms</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title-badge">Analizador Web App</h3>
+              <div class="card-actions">
+                <span class="card-year">2026</span>
+                <button type="button" class="btn-card-secondary" data-project-modal="analizador" data-i18n="btn.details">Detalles</button>
+                <a href="https://github.com/VictoriaBetancourt/analizador-app" target="_blank" rel="noopener noreferrer" class="btn-card-primary">GitHub ↗</a>
+              </div>
+            </div>
+
+            <p class="card-desc" data-i18n="card.analizador.desc">
+              Aplicación web de análisis interactivo preparada para integrarse con flujo serverless. Interfaz minimalista centrada en entrada rápida y lectura clara de resultados.
+            </p>
+
+            <div class="card-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Web Utility</span>
+              <span class="tech-tag">Serverless</span>
+            </div>
+          </div>
+          <div class="card-accent-bar"></div>
+        </article>
+
+        <!-- Proyecto Librería -->
+        <article class="reveal project-card">
+          <div class="card-media">
+            <div class="mockup-stage bg-libreria">
+              <div class="browser-window">
+                <div class="browser-chrome">
+                  <div class="chrome-dots"><span></span><span></span><span></span></div>
+                  <span class="chrome-url">proyecto-libreria / catalogo</span>
+                </div>
+                <div class="browser-body">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-family: var(--font-display); font-size: 12px; color: #e0e7ff;">Catálogo Editorial</span>
+                    <span style="font-family: var(--font-mono); font-size: 8px; color: rgba(255,255,255,0.45);">SEARCH · FILTER</span>
+                  </div>
+                  <div class="book-shelf">
+                    <div class="book-card" style="background: linear-gradient(160deg, rgba(99,102,241,0.35), rgba(15,15,28,0.85));">UI / UX</div>
+                    <div class="book-card" style="background: linear-gradient(160deg, rgba(59,130,246,0.32), rgba(15,15,28,0.85));">JS ES6</div>
+                    <div class="book-card" style="background: linear-gradient(160deg, rgba(168,85,247,0.32), rgba(15,15,28,0.85));">DESIGN</div>
+                    <div class="book-card" style="background: linear-gradient(160deg, rgba(14,165,233,0.32), rgba(15,15,28,0.85));">SYSTEMS</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title-badge">Proyecto Librería</h3>
+              <div class="card-actions">
+                <span class="card-year">2026</span>
+                <button type="button" class="btn-card-secondary" data-project-modal="libreria" data-i18n="btn.details">Detalles</button>
+                <a href="https://github.com/VictoriaBetancourt/proyecto-libreria" target="_blank" rel="noopener noreferrer" class="btn-card-primary">GitHub ↗</a>
+              </div>
+            </div>
+
+            <p class="card-desc" data-i18n="card.libreria.desc">
+              Sistema web de librería con organización visual de catálogo, jerarquía tipográfica clara y estructura orientada a exploración de títulos e inventario.
+            </p>
+
+            <div class="card-tags">
+              <span class="tech-tag">Catalog UI</span>
+              <span class="tech-tag">Frontend</span>
+              <span class="tech-tag">Information Architecture</span>
+              <span class="tech-tag">Git</span>
+            </div>
+          </div>
+          <div class="card-accent-bar"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 · INTERFACES, COMPONENTS & FRONTEND CRAFT (with WebGL Section Canvas)
+         ==================================================================== -->
+    <section id="ui-craft" data-accent="34 197 94" class="portfolio-section section-with-shader">
+      <canvas id="sc-ui" class="section-canvas" aria-hidden="true"></canvas>
+
+      <div class="container section-foreground">
+        <div class="reveal section-header">
+          <div class="section-index-row">
+            <span class="section-number">03</span>
+            <div class="section-rule"></div>
+          </div>
+          <h2 class="section-title" data-i18n="sec3.title">Interfaces, Componentes &amp; Craft UI</h2>
+          <p class="section-desc" data-i18n="sec3.desc">
+            Componentes frontend construidos desde cero para dominar CSS 3D, validación avanzada, accesibilidad y arquitectura limpia en JavaScript. Prueba las mini-demos en vivo directamente en cada tarjeta.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Interactive Mini 3D Carousel Card -->
+          <article class="reveal project-card featured-highlight">
+            <div class="card-media">
+              <div class="mini-widget-stage">
+                <div class="mini-3d-scene">
+                  <div id="mini-3d-ring" class="mini-3d-ring"></div>
+                </div>
+                <div class="mini-widget-controls">
+                  <button id="mini-prev" class="mini-ctrl-btn" type="button">← Prev</button>
+                  <span id="mini-counter" style="font-family: var(--font-mono); font-size: 0.7rem; color: rgba(255,255,255,0.5);">1/4</span>
+                  <button id="mini-next" class="mini-ctrl-btn" type="button">Next →</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-top">
+                <h3 class="card-title-badge">Carrusel 3D de Mascotas</h3>
+                <div class="card-actions">
+                  <span class="card-year">2026</span>
+                  <button type="button" class="btn-card-primary" data-project-modal="carrusel" data-i18n="btn.details">Detalles</button>
+                </div>
+              </div>
+
+              <p class="card-desc" data-i18n="card.carrusel.desc">
+                Carrusel 3D interactivo en CSS preserve-3d con cálculo dinámico de ángulos, navegación por teclado/swipe, auto-rotación y persistencia CRUD en localStorage. ¡Gíralo arriba!
+              </p>
+
+              <div class="card-tags">
+                <span class="tech-tag">CSS 3D Transform</span>
+                <span class="tech-tag">Vanilla JS</span>
+                <span class="tech-tag">localStorage</span>
+                <span class="tech-tag">Touch Swipe</span>
+              </div>
+            </div>
+            <div class="card-accent-bar"></div>
+          </article>
+
+          <!-- Interactive Mini Form Validation Engine Card -->
+          <article class="reveal project-card">
+            <div class="card-media">
+              <div class="mini-widget-stage">
+                <div class="mini-val-box">
+                  <label for="mini-val-email" class="mini-val-label">LIVE VALIDATION ENGINE · PRUÉBALO</label>
+                  <input
+                    id="mini-val-email"
+                    class="mini-val-input"
+                    type="text"
+                    value="victoria @correo"
+                    autocomplete="off"
+                    spellcheck="false"
+                    aria-label="Prueba el motor de validación de correo"
+                  >
+                  <div id="mini-val-feedback" class="mini-val-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-top">
+                <h3 class="card-title-badge">Motor de Validación Modular</h3>
+                <div class="card-actions">
+                  <span class="card-year">2026</span>
+                  <button type="button" class="btn-card-primary" data-project-modal="validacion" data-i18n="btn.details">Detalles</button>
+                </div>
+              </div>
+
+              <p class="card-desc" data-i18n="card.validacion.desc">
+                Motor modular de validación frontend que detecta y subraya exactamente el carácter inválido en tiempo real con mensajes claros. ¡Escribe un correo arriba para probarlo!
+              </p>
+
+              <div class="card-tags">
+                <span class="tech-tag">JavaScript ES6</span>
+                <span class="tech-tag">Modular Engine</span>
+                <span class="tech-tag">Form UX</span>
+                <span class="tech-tag">Accessibility</span>
+              </div>
+            </div>
+            <div class="card-accent-bar"></div>
+          </article>
+        </div>
+
+        <!-- Frontend Engineering Pillars -->
+        <div class="skills-strip">
+          <div class="reveal skill-pillar">
+            <div class="skill-pillar-kicker" data-i18n="pillar1.kicker">01 · UI &amp; Layout</div>
+            <h3 data-i18n="pillar1.title">Diseño Responsivo &amp; Sistemas Visuales</h3>
+            <p data-i18n="pillar1.desc">
+              Maquetación semántica en HTML5, CSS Grid/Flexbox, tipografía fluida y tokens consistentes pensados primero para la claridad del usuario.
+            </p>
+          </div>
+
+          <div class="reveal reveal-delay-1 skill-pillar">
+            <div class="skill-pillar-kicker" data-i18n="pillar2.kicker">02 · Ingeniería Frontend</div>
+            <h3 data-i18n="pillar2.title">JavaScript Moderno &amp; TypeScript</h3>
+            <p data-i18n="pillar2.desc">
+              Componentes modulares, manejo de estado limpio, validaciones precisas, consumo de APIs y código legible listo para crecer en equipo.
+            </p>
+          </div>
+
+          <div class="reveal reveal-delay-2 skill-pillar">
+            <div class="skill-pillar-kicker" data-i18n="pillar3.kicker">03 · Interacción &amp; Performance</div>
+            <h3 data-i18n="pillar3.title">Micro-interacciones &amp; Despliegue Web</h3>
+            <p data-i18n="pillar3.desc">
+              Animaciones fluidas a 60fps, transformaciones 3D, accesibilidad y publicación continua en Vercel y GitHub Pages.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 · INTERACTIVE FRONTEND LAB (LIVE WEBGL SHADER)
+         ==================================================================== -->
+    <section id="demos" data-accent="236 72 153" class="portfolio-section container">
+      <div class="reveal section-header">
+        <div class="section-index-row">
+          <span class="section-number">04</span>
+          <div class="section-rule"></div>
+        </div>
+        <h2 class="section-title" data-i18n="sec4.title">Frontend Lab — Demos Interactivos</h2>
+        <p class="section-desc" data-i18n="sec4.desc">
+          Gráficos WebGL y shaders corriendo en tiempo real en el navegador — mueve el cursor o cambia de modo.
+        </p>
+      </div>
+
+      <div class="reveal demo-frame">
+        <canvas id="ic-demo" aria-label="Shader interactivo en WebGL"></canvas>
+
+        <div class="demo-badge-top">
+          <span id="demo-coords" class="demo-hud-pill">CURSOR 0.50, 0.50</span>
+          <span class="demo-hud-pill">INTERACTIVE ↖</span>
+        </div>
+
+        <div class="demo-overlay-bottom">
+          <div>
+            <p class="demo-caption-title" data-i18n="demo.title">CAMPOS REACTIVOS EN TIEMPO REAL</p>
+            <p class="demo-caption-sub" data-i18n="demo.sub">
+              Shaders GLSL ejecutándose en WebGL — mueve el cursor para deformar el campo.
+            </p>
+          </div>
+
+          <div class="demo-mode-bar" role="group" aria-label="Modos del shader">
+            <button type="button" class="demo-mode-btn active" data-mode="0">Aurora</button>
+            <button type="button" class="demo-mode-btn" data-mode="1">Hyperbolic</button>
+            <button type="button" class="demo-mode-btn" data-mode="2">Neon Grid</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-kicker" data-i18n="footer.kicker">Construido con</p>
+        <p class="footer-built">HTML5 · CSS3 · JavaScript ES6 · WebGL Shaders</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/VictoriaBetancourt" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub ↗</a>
+        <span class="footer-sep">·</span>
+        <a href="https://nailify-psi.vercel.app" target="_blank" rel="noopener noreferrer" class="footer-link">Nailify ↗</a>
+        <span class="footer-sep">·</span>
+        <a href="#about" class="footer-link" data-i18n="footer.back">Volver arriba ↑</a>
+        <span class="footer-sep">·</span>
+        <span class="footer-year">Victoria Montes · 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       PROJECT DETAIL MODAL
+       ====================================================================== -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p id="modal-subtitle" class="modal-subtitle"></p>
+          <h3 id="modal-title" class="modal-title"></h3>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Cerrar">ESC ×</button>
+      </div>
+
+      <p id="modal-desc" class="modal-body-text"></p>
+      <ul id="modal-highlights" class="modal-highlights"></ul>
+
+      <div class="modal-footer">
+        <div id="modal-tags" class="card-tags"></div>
+        <div id="modal-actions" class="card-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./shaders.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
